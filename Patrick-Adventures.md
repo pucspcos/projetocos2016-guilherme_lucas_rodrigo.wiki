@@ -1,1 +1,1 @@
-Patrick 
+Patrick é um menino levado que sempre apronta com toda vizinhança, porem um dia ele começa a passar mal, mas ninguém acredita nele e cabe ao jogador conseguir convencer os moradores de seu condomínio que ele está falando a verdade. 
