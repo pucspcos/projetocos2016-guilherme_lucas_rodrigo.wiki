@@ -1,1 +1,1 @@
-Welcome to the projetocos2016-guilherme_lucas_rodrigo wiki!
+Escolhemos pelo projeto 2, que se trata da criação de uma narrativa não-linear desenvolvido em Twine, que tenha geração procedural de conteúdo, baseada no jogo "Where is Carmem San Diego".
